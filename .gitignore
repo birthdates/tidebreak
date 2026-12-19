@@ -1,0 +1,16 @@
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local save & config data
+.tidebreak/
+save.json
+config.json
+
+# Temporary / build artifacts
+*.log
+*.tmp
+__pycache__/
+*.pyc
